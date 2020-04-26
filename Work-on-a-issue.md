@@ -1,14 +1,14 @@
-Create a feature branch to work on this issue:
+1. Create a feature branch to work on this issue:
 
 `(master) $ git checkout -b issue/472-issue-title`
 
 Work and commit onto your branch as normal.
 
-Now push to the remote:
+2. Now push to the remote:
 
 `(issue/472-issue-title) $ git push -u origin issue/472-issue-title`
 
-and attach your commits to the original issue, thereby converting it into a pull request.
+3. Attach your commits to the original issue, thereby converting it into a pull request.
 
 `(issue/472-issue-title) $ hub pull-request -i 472 -h mirandarfsm:issue/472-issue-title`
 
