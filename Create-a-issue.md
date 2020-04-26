@@ -25,7 +25,7 @@ While we welcome **images/screenshots** to help explain a problem, be aware that
 
 ### Tips
 * Consider swapping to the preview tab in order to read through your issue at any stage to confirm the issue reads as expected.
-* If you have trouble following this template, or with the initial investigation that is required, please politely ask for assistance from the fantastic community of people on the [NVDA users mailing list](https://github.com/nvaccess/nvda-community/wiki/Connect#international-users-mailing-list-english)
+* If you have trouble following this template, or with the initial investigation that is required, please politely ask for assistance from the fantastic community of people on the [users mailing list](https://github.com/mirandarfsm/escala-rest-api/wiki/Connect)
 
 
 ## Feature Request template
